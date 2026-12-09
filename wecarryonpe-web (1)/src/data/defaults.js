@@ -1,0 +1,231 @@
+export const ORDER_STATUSES = [
+  'Por Cotizar',
+  'Cotizado',
+  'Pedido Recibido',
+  'Checkeado en USA',
+  'Listo en Lima',
+  'Entregado',
+];
+
+export const EXPENSE_CATEGORIES = [
+  'Transporte',
+  'Equipaje adicional',
+  'Combustible',
+  'Alojamiento',
+  'Almacén EE. UU.',
+  'Otros gastos operativos',
+];
+
+export const PROVINCE_AGENCIES = [
+  'Agencia Shalom',
+  'Agencia Olva Courier',
+  'Agencia Marvisur',
+  'Agencia de transporte estándar',
+  'Otra opción',
+];
+
+export const QUOTA_META = [
+  { key: 'laptops', label: 'Laptops', defaultLimit: 1 },
+  { key: 'celulares', label: 'Celulares', defaultLimit: 2 },
+  { key: 'vitaminas', label: 'Vitaminas', defaultLimit: 5 },
+  { key: 'camaras', label: 'Cámaras', defaultLimit: 1 },
+  { key: 'ipads', label: 'iPads', defaultLimit: 1 },
+  { key: 'smartwatches', label: 'Smartwatches', defaultLimit: 1 },
+  { key: 'calzado', label: 'Calzado', defaultLimit: 4 },
+  { key: 'suplementos_pote', label: 'Suplementos en pote', defaultLimit: 2 },
+  { key: 'the_ordinary', label: 'The Ordinary', defaultLimit: 8 },
+];
+
+export const DEFAULT_QUOTA_LIMITS = {
+  laptops: 1,
+  celulares: 2,
+  vitaminas: 5,
+  camaras: 1,
+  ipads: 1,
+  smartwatches: 1,
+  calzado: 4,
+  suplementos_pote: 2,
+  the_ordinary: 8,
+};
+
+export const TARIFF_CATEGORIES = [
+  'TECH',
+  'ROPA Y CALZADO',
+  'VITAMINAS Y SUPLEMENTOS',
+  'MAKEUP, PERFUMES Y CREMAS',
+  'PESO Y MISCELÁNEOS',
+];
+
+// 62 Tarifas Oficiales Internas de We Carry On (en USD)
+export const INITIAL_TARIFFS = [
+  // TECH (24)
+  { id: 't01', category: 'TECH', name: 'iPhone', price: 100, ref: '', quotaKey: 'celulares', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't02', category: 'TECH', name: 'iPhone tarifa alternativa (solo Admin)', price: 95, ref: 'Solo Admin', quotaKey: 'celulares', adminOnly: true, customsWarning: false, forcePorCotizar: false, note: 'Tarifa alternativa exclusiva para Admin' },
+  { id: 't03', category: 'TECH', name: 'MacBook', price: 120, ref: '', quotaKey: 'laptops', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: 'Tip: Siempre es mejor que nosotros compremos las Mac de Apple' },
+  { id: 't04', category: 'TECH', name: 'Laptop 16 pulgadas', price: 150, ref: '', quotaKey: 'laptops', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't05', category: 'TECH', name: 'iPad 9na gen', price: 40, ref: '', quotaKey: 'ipads', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't06', category: 'TECH', name: 'iPad 10ma gen', price: 45, ref: '', quotaKey: 'ipads', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't07', category: 'TECH', name: 'iPad Mini', price: 50, ref: '', quotaKey: 'ipads', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't08', category: 'TECH', name: 'iPad Air', price: 50, ref: '', quotaKey: 'ipads', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't09', category: 'TECH', name: 'iPad Pro', price: 60, ref: '', quotaKey: 'ipads', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't10', category: 'TECH', name: 'Apple Watch', price: 35, ref: 'Ref. $30-45', quotaKey: 'smartwatches', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't11', category: 'TECH', name: 'Smartwatch', price: 35, ref: '', quotaKey: 'smartwatches', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't12', category: 'TECH', name: 'Laptop mayor a $2000', price: 200, ref: '', quotaKey: 'laptops', adminOnly: false, customsWarning: true, forcePorCotizar: false, note: '' },
+  { id: 't13', category: 'TECH', name: 'Laptop gaming 16-17 pulgadas', price: 160, ref: '', quotaKey: 'laptops', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't14', category: 'TECH', name: 'Cargador cubito', price: 8, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't15', category: 'TECH', name: 'Cable cargador', price: 7, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't16', category: 'TECH', name: 'Cámara profesional', price: 65, ref: 'Ref. $50-80', quotaKey: 'camaras', adminOnly: false, customsWarning: true, forcePorCotizar: false, note: 'Aviso arancelario' },
+  { id: 't17', category: 'TECH', name: 'Lentes de cámara', price: 70, ref: 'Aviso arancelario', quotaKey: null, adminOnly: false, customsWarning: true, forcePorCotizar: false, note: 'Aviso arancelario' },
+  { id: 't18', category: 'TECH', name: 'SSD portátil SanDisk', price: 12, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't19', category: 'TECH', name: 'Baterías/memorias externas', price: 12, ref: 'Ref. $10-15', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't20', category: 'TECH', name: 'Cámara GoPro', price: 35, ref: '', quotaKey: 'camaras', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't21', category: 'TECH', name: 'AirPods', price: 17, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't22', category: 'TECH', name: 'Headphones grandes/gaming', price: 22, ref: 'Ref. $20-25', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't23', category: 'TECH', name: 'Apple Pencil', price: 15, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't24', category: 'TECH', name: 'Powerbank', price: 10, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+
+  // ROPA Y CALZADO (18)
+  { id: 't25', category: 'ROPA Y CALZADO', name: 'Polos', price: 8, ref: 'Por prenda', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't26', category: 'ROPA Y CALZADO', name: 'Shorts', price: 8, ref: 'Por prenda', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't27', category: 'ROPA Y CALZADO', name: 'Camisas', price: 8, ref: 'Por prenda', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't28', category: 'ROPA Y CALZADO', name: 'Camisas gama alta ($150-200)', price: 10, ref: 'Ref. $9-10', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't29', category: 'ROPA Y CALZADO', name: 'Jeans', price: 10, ref: 'Por prenda', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't30', category: 'ROPA Y CALZADO', name: 'Jeans gama alta', price: 11, ref: 'Por prenda', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't31', category: 'ROPA Y CALZADO', name: 'Casacas', price: 15, ref: 'Por prenda', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't32', category: 'ROPA Y CALZADO', name: 'Poleras', price: 12, ref: 'Por prenda', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't33', category: 'ROPA Y CALZADO', name: 'Casco de moto', price: 40, ref: 'Por casco', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't34', category: 'ROPA Y CALZADO', name: 'Zapatillas sin caja', price: 20, ref: '', quotaKey: 'calzado', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't35', category: 'ROPA Y CALZADO', name: 'Zapatillas con caja', price: 25, ref: 'Empaque plegable', quotaKey: 'calzado', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: 'Empaque plegable cuando corresponda' },
+  { id: 't36', category: 'ROPA Y CALZADO', name: 'Sandalias', price: 14, ref: 'Ref. $12-15', quotaKey: 'calzado', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't37', category: 'ROPA Y CALZADO', name: 'Botines', price: 20, ref: '', quotaKey: 'calzado', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't38', category: 'ROPA Y CALZADO', name: 'Botas largas/pesadas', price: 25, ref: '', quotaKey: 'calzado', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't39', category: 'ROPA Y CALZADO', name: 'Mochilas', price: 25, ref: 'Revisar peso y tamaño', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't40', category: 'ROPA Y CALZADO', name: 'Carteras', price: 20, ref: 'Ref. $15-40', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't41', category: 'ROPA Y CALZADO', name: 'Cartera $400-500', price: 40, ref: 'Gama alta', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't42', category: 'ROPA Y CALZADO', name: 'Lentes de sol', price: 15, ref: 'Ref. $15+', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+
+  // VITAMINAS Y SUPLEMENTOS (3)
+  { id: 't43', category: 'VITAMINAS Y SUPLEMENTOS', name: 'Vitaminas pequeñas (<5 pulgadas y <300g)', price: 9, ref: '', quotaKey: 'vitaminas', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't44', category: 'VITAMINAS Y SUPLEMENTOS', name: 'Vitaminas grandes (5 pulgadas a más)', price: 11, ref: '', quotaKey: 'vitaminas', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't45', category: 'VITAMINAS Y SUPLEMENTOS', name: 'Suplementos proteicos y colágeno en pote', price: 15, ref: 'Ej: EQUIP, proteínas, colágeno', quotaKey: 'suplementos_pote', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+
+  // MAKEUP, PERFUMES Y CREMAS (7)
+  { id: 't46', category: 'MAKEUP, PERFUMES Y CREMAS', name: 'Bases, rímel y lipstick', price: 7, ref: 'Por producto', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't47', category: 'MAKEUP, PERFUMES Y CREMAS', name: 'Cosméticos gama alta', price: 9, ref: 'Aprox. +$2 sobre básico', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't48', category: 'MAKEUP, PERFUMES Y CREMAS', name: 'Referencia interna "The Ordinary 3, 6, 7, 8" (solo Admin)', price: 6, ref: 'Solo Admin', quotaKey: 'the_ordinary', adminOnly: true, customsWarning: false, forcePorCotizar: false, note: 'Referencia interna solo Admin' },
+  { id: 't49', category: 'MAKEUP, PERFUMES Y CREMAS', name: 'The Ordinary 30ml', price: 5, ref: 'Por frasco', quotaKey: 'the_ordinary', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't50', category: 'MAKEUP, PERFUMES Y CREMAS', name: 'The Ordinary 60ml', price: 7, ref: 'Por frasco', quotaKey: 'the_ordinary', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't51', category: 'MAKEUP, PERFUMES Y CREMAS', name: 'The Ordinary 100ml', price: 8, ref: 'Por frasco', quotaKey: 'the_ordinary', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't52', category: 'MAKEUP, PERFUMES Y CREMAS', name: 'The Ordinary o similares >100ml', price: 9, ref: 'Por frasco', quotaKey: 'the_ordinary', adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+
+  // PESO Y MISCELÁNEOS (10)
+  { id: 't53', category: 'PESO Y MISCELÁNEOS', name: 'Artículos pesados por Kg', price: 16, ref: '$16 por kg', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: 'Indica cantidad en kg aproximados' },
+  { id: 't54', category: 'PESO Y MISCELÁNEOS', name: 'Cadenas de bicicleta', price: 9, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't55', category: 'PESO Y MISCELÁNEOS', name: 'Llantas de bicicleta', price: 9, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't56', category: 'PESO Y MISCELÁNEOS', name: 'Casco de bicicleta', price: 20, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't57', category: 'PESO Y MISCELÁNEOS', name: 'Peluches', price: 8, ref: 'Revisar tamaño y peso', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't58', category: 'PESO Y MISCELÁNEOS', name: 'Libros', price: 10, ref: 'Ref. $8-15', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't59', category: 'PESO Y MISCELÁNEOS', name: 'Tomatodos/termos', price: 13, ref: 'Ref. $12-15', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't60', category: 'PESO Y MISCELÁNEOS', name: 'Tazas', price: 8, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't61', category: 'PESO Y MISCELÁNEOS', name: 'Fundas de laptop', price: 9, ref: '', quotaKey: null, adminOnly: false, customsWarning: false, forcePorCotizar: false, note: '' },
+  { id: 't62', category: 'PESO Y MISCELÁNEOS', name: 'Drones o repuestos vehiculares', price: 0, ref: 'Por Cotizar + WhatsApp', quotaKey: null, adminOnly: false, customsWarning: true, forcePorCotizar: true, note: 'Pasa a Por Cotizar con aviso de consulta por WhatsApp' },
+];
+
+export const INITIAL_AI_MEMORY = [
+  { id: 'm01', productName: 'Case / carcasa protectora de celular iPhone o Samsung', category: 'TECH', unitFee: 7, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm02', productName: 'Apple AirTag unidad individual o funda AirTag', category: 'TECH', unitFee: 7, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm03', productName: 'Amazon Kindle lector de libros electrónicos', category: 'TECH', unitFee: 20, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm04', productName: 'Consola portátil mini retro (ej. Miyoo Mini)', category: 'TECH', unitFee: 15, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm05', productName: 'Router Wi-Fi doméstico (TP-Link o similar)', category: 'TECH', unitFee: 20, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm06', productName: 'Amazon Echo Dot / Apple HomePod Mini', category: 'TECH', unitFee: 14, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm07', productName: 'Audífonos over-ear Bose / Sony / Logitech con case', category: 'TECH', unitFee: 22, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm08', productName: 'Mouse inalámbrico / webcam compacta', category: 'TECH', unitFee: 12, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm09', productName: 'Teclado compacto inalámbrico o para iPad', category: 'TECH', unitFee: 15, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm10', productName: 'Micrófono de transmisión Rode PodMic', category: 'TECH', unitFee: 25, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm11', productName: 'Cámara Insta360 deportiva compacta', category: 'TECH', unitFee: 45, quotaKey: 'camaras', source: 'Histórico WCO' },
+  { id: 'm12', productName: 'Lentes de realidad virtual / VR headset', category: 'TECH', unitFee: 35, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm13', productName: 'Memoria MicroSD / tarjeta SD Sandisk', category: 'TECH', unitFee: 7, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm14', productName: 'Disco duro interno o externo (Seagate / LaCie)', category: 'TECH', unitFee: 18, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm15', productName: 'Perfume botella estándar (ej. Layton, Perry Ellis, Juliette)', category: 'MAKEUP, PERFUMES Y CREMAS', unitFee: 15, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm16', productName: 'Decants / muestras de perfume (pack 4-6 unidades)', category: 'MAKEUP, PERFUMES Y CREMAS', unitFee: 7, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm17', productName: 'Serum skincare coreano o facial (COSRX, Caudalie, Olehenriksen)', category: 'MAKEUP, PERFUMES Y CREMAS', unitFee: 8, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm18', productName: 'Rubor / corrector / lip balm (Rhode, Summer Fridays, Patrick Ta, Kosas, Tower28)', category: 'MAKEUP, PERFUMES Y CREMAS', unitFee: 7, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm19', productName: 'Shampoo / acondicionador / crema corporal (OUAI, Briogeo, Kristin Ess, Aquaphor)', category: 'MAKEUP, PERFUMES Y CREMAS', unitFee: 10, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm20', productName: 'Gotas para ojos (Lumify, Refresh Tears)', category: 'MAKEUP, PERFUMES Y CREMAS', unitFee: 7, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm21', productName: 'Desodorante / protector solar / bálsamo pequeño (Native, Eucerin)', category: 'MAKEUP, PERFUMES Y CREMAS', unitFee: 8, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm22', productName: 'Vitaminas en frasco (Nature Made, NOW, Designs for Health, Pure, Nordic Naturals)', category: 'VITAMINAS Y SUPLEMENTOS', unitFee: 9, quotaKey: 'vitaminas', source: 'Histórico WCO' },
+  { id: 'm23', productName: 'Gomitas / suplemento grande (Garden of Life, Centrum grande, Himalaya)', category: 'VITAMINAS Y SUPLEMENTOS', unitFee: 11, quotaKey: 'vitaminas', source: 'Histórico WCO' },
+  { id: 'm24', productName: 'Analgésico / OTC pequeño (Excedrin, Tylenol, Melatonina)', category: 'VITAMINAS Y SUPLEMENTOS', unitFee: 8, quotaKey: 'vitaminas', source: 'Histórico WCO' },
+  { id: 'm25', productName: 'Reloj de pulsera (G-Shock, Michael Kors, Garmin)', category: 'ROPA Y CALZADO', unitFee: 18, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm26', productName: 'Gorra deportiva (Nike, New Era, etc.)', category: 'ROPA Y CALZADO', unitFee: 7, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm27', productName: 'Top deportivo / ropa interior / medias / guantes ligeros', category: 'ROPA Y CALZADO', unitFee: 7, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm28', productName: 'Vestido / pijama / uniforme médico', category: 'ROPA Y CALZADO', unitFee: 12, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm29', productName: 'Collar / aretes / accesorio de joyería pequeña', category: 'ROPA Y CALZADO', unitFee: 8, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm30', productName: 'Figura coleccionable Bandai / Gundam / Funko', category: 'PESO Y MISCELÁNEOS', unitFee: 18, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm31', productName: 'Set Lego mediano', category: 'PESO Y MISCELÁNEOS', unitFee: 25, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm32', productName: 'Tomatodo Stanley / termo térmico acero inoxidable', category: 'PESO Y MISCELÁNEOS', unitFee: 12, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm33', productName: 'Cepillo dental eléctrico Oral-B o irrigador bucal', category: 'PESO Y MISCELÁNEOS', unitFee: 16, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm34', productName: 'Juego de mesa o cartas coleccionables / CD musical', category: 'PESO Y MISCELÁNEOS', unitFee: 9, quotaKey: null, source: 'Histórico WCO' },
+  { id: 'm35', productName: 'Accesorios para bebé (tazón, aspirador nasal, tomatodo bebé)', category: 'PESO Y MISCELÁNEOS', unitFee: 8, quotaKey: null, source: 'Histórico WCO' },
+];
+
+export const INITIAL_TRIPS = [
+  {
+    id: 'trip_feb_2027',
+    name: 'Viaje Febrero 2027',
+    tripDatesLabel: 'Del 2 al 5 de febrero de 2027',
+    cutoffDate: '2027-01-29',
+    arrivalDate: '2027-02-05',
+    travelers: 2,
+    status: 'open',
+    expenses: [],
+    customQuotas: {},
+    createdAt: '2026-12-09T18:00:00.000Z',
+  },
+];
+
+export const DEFAULT_CONFIG = {
+  adminCode: 'wecarryon2026',
+  whatsappNumber: '51989344523',
+  whatsappDisplay: '+51 989 344 523',
+  instagramUrl: 'https://www.instagram.com/wecarryon.pe/',
+  instagramHandle: '@wecarryon.pe',
+  contactEmail: 'info@wecarryonpe.com',
+  usaAddress: {
+    recipientName: 'Sebastian Arcela',
+    street: '8313 NW 68TH ST',
+    cityStateZip: 'MIAMI, FL 33166-2654',
+    country: 'United States',
+    phone: '786-5770809',
+    hours: 'Recepción de paquetes de lunes a viernes de 9:00 am a 5:00 pm (cerrado sábados, domingos y feriados)',
+  },
+  surcoAddress: 'Calle Pío XII 393, Dpto 201, Santiago de Surco',
+  surcoReference: 'Frente al colegio Pío XII, cerca a la embajada de USA',
+  branding: {
+    logoUrl: '/logo.png',
+    heroPhotoUrl: 'https://images.unsplash.com/photo-1535498730771-e735b998cd64?auto=format&fit=crop&w=1400&q=80',
+    secondaryPhotoUrl: 'https://images.unsplash.com/photo-1514214246283-d427a95c5d2f?auto=format&fit=crop&w=1200&q=80',
+  },
+  firebase: {
+    apiKey: 'AIzaSyAz2ERqVBAsY0X8zcsagQf63UaX4PbPpvk',
+    authDomain: 'wecarryon-3d6f0.firebaseapp.com',
+    projectId: 'wecarryon-3d6f0',
+    storageBucket: 'wecarryon-3d6f0.firebasestorage.app',
+    messagingSenderId: '860551817708',
+    appId: '1:860551817708:web:6f3d6e6a004bdb7db438c9',
+    measurementId: 'G-8RE5JH9N2T',
+  },
+  cloudinary: {
+    cloudName: 'fh7sraur',
+    uploadPreset: 'wecarryon_comprobantes',
+    fallbackPreset: 'wecarryon',
+  },
+  emailjs: {
+    serviceId: 'service_48yaifv',
+    publicKey: 'XiaSAHkERUsnHUw51',
+    templateReceived: 'template_1ljrwt7',
+    templateReady: 'Pedido Chequeado',
+  },
+  tariffs: INITIAL_TARIFFS,
+  quotaLimits: DEFAULT_QUOTA_LIMITS,
+};
